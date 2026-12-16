@@ -17,8 +17,32 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+
+```python
+import pandas as pd
+import numpy as np
+
+exam_data = {'name': ['Anu', 'Ravi', 'Meena'],
+             'score': [15, np.nan, 18],
+             'attempts': [1, 2, 1],
+             'qualify': ['yes', 'no', 'yes']}
+labels = ['a', 'b', 'c']
+df = pd.DataFrame(exam_data, index=labels)
+print(df)
+```
+
+**Explanation:** The index argument supplies custom row labels; NaN represents a missing score.
 
 ## Output
 
+Expected sample output:
+```text
+    name  score  attempts qualify
+a    Anu   15.0         1     yes
+b   Ravi    NaN         2      no
+c  Meena   18.0         1     yes
+```
+
 ## Result
+
+The program demonstrates the specified Python concept.
